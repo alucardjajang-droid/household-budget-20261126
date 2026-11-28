@@ -1,0 +1,147 @@
+/* DompetKeluarga — warm plum + cream design, distinct from any other site. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+  background: #faf6f0;
+  color: #2b2438;
+  line-height: 1.5;
+}
+header {
+  background: #33265e;
+  color: #fff;
+  padding: 14px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand { display: flex; gap: 12px; align-items: center; }
+.logo {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: #ffd166; color: #33265e;
+  display: grid; place-items: center;
+  font-weight: 800; font-size: 15px;
+}
+.brand strong { display: block; font-size: 20px; letter-spacing: .2px; }
+.brand span { font-size: 13px; color: #d9d2f2; }
+nav { display: flex; flex-wrap: wrap; gap: 4px; }
+nav a {
+  color: #e8e2f7; text-decoration: none;
+  padding: 8px 12px; border-radius: 8px; font-size: 14px;
+}
+nav a:hover { background: #463a7d; color: #fff; }
+nav a.active { background: #e2603f; color: #fff; font-weight: 700; }
+main { max-width: 1080px; margin: 0 auto; padding: 24px 20px 40px; }
+footer { max-width: 1080px; margin: 0 auto; padding: 0 20px 32px; color: #6b6480; font-size: 13px; }
+h1 { font-size: 28px; margin: 4px 0 8px; color: #33265e; }
+h2 { font-size: 18px; margin: 0 0 12px; color: #33265e; }
+h3 { font-size: 16px; margin: 0 0 6px; color: #33265e; }
+.lede { color: #5b5470; max-width: 720px; margin: 0 0 20px; }
+.note { color: #6b6480; font-size: 13px; }
+.kpis {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 0 0 16px;
+}
+.kpi {
+  background: #fff; border: 1px solid #e8e0d8; border-radius: 12px;
+  padding: 16px;
+}
+.kpi span { display: block; font-size: 13px; color: #6b6480; text-transform: uppercase; letter-spacing: .4px; }
+.kpi strong { display: block; font-size: 24px; color: #33265e; margin: 4px 0; }
+.kpi em { font-style: normal; font-size: 13px; color: #6b6480; }
+.alerts {
+  background: #fdeee7; border: 1px solid #f2b79b; border-radius: 10px;
+  padding: 12px 16px; margin: 0 0 20px; font-size: 14px;
+}
+.alerts.ok { background: #e7f4ec; border-color: #a8d5b8; }
+.cols { display: grid; grid-template-columns: 1fr 1.2fr; gap: 16px; align-items: start; }
+.card {
+  background: #fff; border: 1px solid #e8e0d8; border-radius: 12px;
+  padding: 18px 20px; margin-bottom: 16px;
+}
+.donut-wrap { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.donut-wrap svg { width: 220px; height: 220px; flex: none; }
+.donut-total { font-size: 19px; font-weight: 800; fill: #33265e; }
+.donut-label { font-size: 11px; fill: #6b6480; }
+.legend { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.legend li { margin: 6px 0; }
+.dot { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 7px; }
+ul.plain { list-style: none; margin: 0 0 8px; padding: 0; }
+ul.plain li {
+  display: flex; justify-content: space-between; gap: 12px;
+  padding: 9px 0; border-bottom: 1px solid #f0e9df; font-size: 14px;
+}
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid #f0e9df; vertical-align: top; }
+th { color: #6b6480; font-size: 12px; text-transform: uppercase; letter-spacing: .4px; }
+.num { text-align: right; white-space: nowrap; }
+td.actions { white-space: nowrap; text-align: right; }
+button { cursor: pointer; font: inherit; }
+td.actions button {
+  background: #f0e9df; border: 1px solid #ddd2c2; border-radius: 6px;
+  padding: 4px 9px; font-size: 13px;
+}
+td.actions button:hover { background: #e2d7c6; }
+.btn {
+  display: inline-block; background: #33265e; color: #fff; text-decoration: none;
+  border: none; border-radius: 8px; padding: 9px 16px; font-size: 14px; font-weight: 700;
+}
+.btn.primary { background: #e2603f; }
+.btn:hover { filter: brightness(1.08); }
+.bar-row { margin: 12px 0; }
+.bar-head { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
+.bar-head em { font-style: normal; color: #6b6480; }
+.bar-track {
+  height: 12px; background: #f0e9df; border-radius: 6px; margin-top: 5px; overflow: hidden;
+}
+.bar-fill { height: 100%; border-radius: 6px; }
+.budget-card { padding: 12px 0; border-bottom: 1px solid #f0e9df; }
+.budget-card:last-child { border-bottom: none; }
+.budget-card p { margin: 6px 0 0; font-size: 13px; color: #5b5470; }
+.badge {
+  font-size: 12px; font-weight: 700; border-radius: 20px; padding: 2px 9px;
+}
+.badge.over { background: #fde3d8; color: #a83c1d; }
+.badge.under { background: #e7f4ec; color: #1e6b43; }
+.form-grid {
+  display: grid; grid-template-columns: 1fr 2fr 1fr 1fr; gap: 10px; align-items: end;
+}
+.form-grid label { font-size: 13px; color: #5b5470; display: block; }
+.form-grid input, .form-grid select, #calc-income {
+  width: 100%; margin-top: 4px; padding: 9px 10px;
+  border: 1px solid #cfc4b4; border-radius: 8px; font: inherit; background: #fff;
+}
+.filters { display: flex; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
+.filters input, .filters select {
+  padding: 9px 10px; border: 1px solid #cfc4b4; border-radius: 8px; font: inherit;
+}
+.filters input { flex: 1; min-width: 180px; }
+.total-line { margin-top: 12px; font-size: 14px; }
+.goals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 16px; }
+.goal-card {
+  background: #fff; border: 1px solid #e8e0d8; border-radius: 12px; padding: 18px;
+}
+.goal-card p { font-size: 14px; color: #5b5470; }
+.goal-form { display: flex; gap: 8px; margin-top: 10px; }
+.goal-form input {
+  flex: 1; min-width: 0; padding: 9px 10px;
+  border: 1px solid #cfc4b4; border-radius: 8px; font: inherit;
+}
+.split { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+.split div {
+  background: #faf6f0; border: 1px solid #e8e0d8; border-radius: 10px; padding: 14px;
+}
+.split span { display: block; font-size: 13px; color: #6b6480; }
+.split strong { font-size: 20px; color: #33265e; }
+#calc-income { max-width: 320px; font-size: 18px; font-weight: 700; }
+@media (max-width: 760px) {
+  .kpis { grid-template-columns: repeat(2, 1fr); }
+  .cols { grid-template-columns: 1fr; }
+  .goals { grid-template-columns: 1fr; }
+  .form-grid { grid-template-columns: 1fr 1fr; }
+  .split { grid-template-columns: 1fr; }
+  h1 { font-size: 23px; }
+  header { padding: 12px 14px; }
+  main { padding: 18px 14px 32px; }
+}
